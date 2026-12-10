@@ -1,0 +1,7 @@
+bin/
+obj/
+appsettings.*.local.json
+out/
+app.zip
+.vs/
+.env
